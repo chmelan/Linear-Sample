@@ -1,2 +1,3 @@
 # Linear-Sample
-A linear test enviroment
+A linear test environment
+I've changed this 
